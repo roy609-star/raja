@@ -1,0 +1,6 @@
+{
+  "name": "Nook & Quill",
+  "description": "An award-winning editorial storytelling portfolio for a luxury independent bookstore, showcasing brand strategy, SEO copywriting, and AI comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
